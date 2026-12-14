@@ -8,7 +8,7 @@ By Prakhar Srivastava.
 
 ## Key findings
 
-- **Jev and Claude Opus 5 were about equally steady.** Jev changed its score on 7 of 50 companies and Opus 5 on 6. Jev cost $0.031 per 1,000 decisions against $3.61 for Opus 5 (about 115 times less), with a median response of 85 ms against 697 ms.
+- **Jev and Claude Opus 5 were about equally steady.** Jev changed its score on 7 of 50 companies and Opus 5 on 6. Jev cost $0.031 per 1,000 decisions against $3.61 for Opus 5 (about 118 times less), with a median response of 85 ms against 697 ms.
 - **Kimi K2.6 at its default setting was the least consistent.** It changed its score on 31 of 50 companies. Lennox and Driven Brands got every score from 1 to 5 across 20 runs of the same question.
 - **Temperature 0 helped Kimi a lot, but did not make it stable.** Flips fell from 31 companies to 11, all of them borderline.
 - **No setting ever flipped on a clear non-fit,** and every setting scored all 15 clear fits 4 or 5 and all 15 clear non-fits 1 or 2. The flips happened on the companies where fit is a judgement call.
