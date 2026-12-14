@@ -6,6 +6,17 @@ This repo asks three models the same ICP-fit question (score 1 to 5) about the s
 
 By Prakhar Srivastava.
 
+## Key findings
+
+- **Jev and Claude Opus 5 were about equally steady.** Jev changed its score on 7 of 50 companies and Opus 5 on 6. Jev cost $0.031 per 1,000 decisions against $3.61 for Opus 5 (about 115 times less), with a median response of 85 ms against 697 ms.
+- **Kimi K2.6 at its default setting was the least consistent.** It changed its score on 31 of 50 companies. Lennox and Driven Brands got every score from 1 to 5 across 20 runs of the same question.
+- **Temperature 0 helped Kimi a lot, but did not make it stable.** Flips fell from 31 companies to 11, all of them borderline.
+- **No setting ever flipped on a clear non-fit,** and every setting scored all 15 clear fits 4 or 5 and all 15 clear non-fits 1 or 2. The flips happened on the companies where fit is a judgement call.
+- **The models agree with each other less than they agree with themselves.** Any two settings gave the same majority score on only 64% to 70% of companies.
+- **How you read Jev's output matters.** Taking its most likely level gives 14% flips; rounding its weighted score gives 2%. See the notes below.
+
+![Flip rate by setting](results/charts/chart1-flip-rate.png)
+
 ## Models and settings
 
 All calls go through OpenRouter with one API key.
@@ -71,10 +82,27 @@ Agreement on majority scores (share of the 50 companies where both settings gave
 | Opus 5 vs Kimi temperature 0 | 64% | 0.40 |
 | Kimi default vs Kimi temperature 0 | 90% | 0.10 |
 
-Charts are in `results/charts/`:
-- `chart1-flip-rate.png`: flip rate by setting and bucket.
-- `chart2-spread-heatmap.png`: score spread per company.
-- `chart3-cost-per-1000.png`: cost per 1,000 decisions.
+Sanity check: every setting scored all 15 clear fits 4 or 5 and all 15 clear non-fits 1 or 2 (majority score). Details in `results/bucket-sanity.csv`.
+
+### Score spread per company
+
+![Score spread heatmap](results/charts/chart2-spread-heatmap.png)
+
+### Cost per 1,000 decisions
+
+![Cost per 1,000 decisions](results/charts/chart3-cost-per-1000.png)
+
+### Companies whose score changed
+
+Score counts out of 20 runs, for example `2:12 3:6 4:2` means twelve 2s, six 3s and two 4s. Every company under every setting is in `results/per-company.csv`.
+
+**Jev 1.14 (7 companies):** Frontdoor `2:12 3:6 4:2`, Otis Worldwide `1:8 2:12`, Leslie's `1:13 2:7`, UniFirst `1:17 2:3`, Aramark `2:1 3:19`, Sunrun `4:1 5:19`, Culligan (clear fit) `4:1 5:19`.
+
+**Claude Opus 5 (6 companies):** Johnson Controls `1:8 2:12`, WM `2:6 3:14`, Clean Harbors `3:12 4:8`, Ryder System `2:13 3:7`, SERVPRO (clear fit) `4:19 5:1`, Mr. Rooter Plumbing (clear fit) `4:19 5:1`.
+
+**Kimi K2.6 temperature 0 (11 companies):** Driven Brands `2:1 3:5 4:14`, Lennox `2:14 3:6`, WM `1:12 2:8`, Clean Harbors `2:14 3:6`, Otis Worldwide `4:6 5:14`, Aramark `2:17 3:3`, Frontdoor `3:2 4:18`, Carrier `2:1 3:19`, Rentokil Initial `1:19 2:1`, UniFirst `1:19 2:1`, Leslie's `3:19 4:1`.
+
+**Kimi K2.6 default (31 companies), the widest swings:** Lennox `1:3 2:3 3:5 4:5 5:2`, Driven Brands `1:1 2:2 3:3 4:11 5:1`, Aramark `1:7 2:6 3:5 4:2`, Carrier `1:3 2:2 3:13 4:2`, Frontdoor `1:1 3:1 4:13 5:4`, Sunrun `1:1 3:1 4:14 5:3`. It also flipped on 12 of the 15 clear fits, between 4 and 5.
 
 ### Notes on reading the results
 
