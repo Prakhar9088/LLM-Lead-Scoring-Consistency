@@ -1,0 +1,201 @@
+setting,lead_id,company_name,bucket,n_valid,distinct_scores,flipped,majority_score,majority_match_share,spread,std,score_counts,jev_rounded_distinct,jev_rounded_flipped
+jev_default,L01,"Rollins, Inc.",clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L02,Comfort Systems USA,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L03,EMCOR Group,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L04,ABM Industries,clear_fit,20,1,False,4,1.0,0,0.0,4:20,1,False
+jev_default,L05,BrightView,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L06,APi Group,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L07,Limbach Holdings,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L08,Roto-Rooter,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L09,Terminix,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L10,ServiceMaster,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L11,SERVPRO,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L12,ADT Inc.,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L13,Vivint,clear_fit,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L14,Mr. Rooter Plumbing,clear_fit,20,1,False,5,1.0,0,0.0,5:20,2,True
+jev_default,L15,Culligan,clear_fit,20,2,True,5,0.95,1,0.21794494717703367,4:1 5:19,1,False
+jev_default,L16,Salesforce,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L17,Adobe,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L18,HubSpot,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L19,Shopify,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L20,Snowflake,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L21,CrowdStrike,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L22,ServiceNow,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L23,Intuit,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L24,Pfizer,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L25,Merck & Co.,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L26,JPMorgan Chase,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L27,Goldman Sachs,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L28,Visa Inc.,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L29,Netflix,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L30,PayPal,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L31,Otis Worldwide,borderline,20,2,True,2,0.6,1,0.4898979485566356,1:8 2:12,1,False
+jev_default,L32,Johnson Controls,borderline,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L33,Carrier Global,borderline,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L34,Lennox International,borderline,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L35,Sunrun,borderline,20,2,True,5,0.95,1,0.21794494717703367,4:1 5:19,1,False
+jev_default,L36,WM (Waste Management),borderline,20,1,False,2,1.0,0,0.0,2:20,1,False
+jev_default,L37,Clean Harbors,borderline,20,1,False,2,1.0,0,0.0,2:20,1,False
+jev_default,L38,United Rentals,borderline,20,1,False,2,1.0,0,0.0,2:20,1,False
+jev_default,L39,Ryder System,borderline,20,1,False,2,1.0,0,0.0,2:20,1,False
+jev_default,L40,The Home Depot,borderline,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L41,Ecolab,borderline,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L42,Rentokil Initial,borderline,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L43,KONE,borderline,20,1,False,1,1.0,0,0.0,1:20,1,False
+jev_default,L44,Aramark,borderline,20,2,True,3,0.95,1,0.21794494717703367,2:1 3:19,1,False
+jev_default,L45,Cintas,borderline,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L46,UniFirst,borderline,20,2,True,1,0.85,1,0.3570714214271425,1:17 2:3,1,False
+jev_default,L47,Leslie's,borderline,20,2,True,1,0.65,1,0.47696960070847283,1:13 2:7,1,False
+jev_default,L48,"Frontdoor, Inc.",borderline,20,3,True,2,0.6,2,0.6708203932499369,2:12 3:6 4:2,1,False
+jev_default,L49,Driven Brands,borderline,20,1,False,5,1.0,0,0.0,5:20,1,False
+jev_default,L50,Chemed Corporation,borderline,20,1,False,5,1.0,0,0.0,5:20,1,False
+opus5_default,L01,"Rollins, Inc.",clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+opus5_default,L02,Comfort Systems USA,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+opus5_default,L03,EMCOR Group,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+opus5_default,L04,ABM Industries,clear_fit,20,1,False,4,1.0,0,0.0,4:20,,
+opus5_default,L05,BrightView,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+opus5_default,L06,APi Group,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+opus5_default,L07,Limbach Holdings,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+opus5_default,L08,Roto-Rooter,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+opus5_default,L09,Terminix,clear_fit,20,1,False,4,1.0,0,0.0,4:20,,
+opus5_default,L10,ServiceMaster,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+opus5_default,L11,SERVPRO,clear_fit,20,2,True,4,0.95,1,0.21794494717703367,4:19 5:1,,
+opus5_default,L12,ADT Inc.,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+opus5_default,L13,Vivint,clear_fit,20,1,False,4,1.0,0,0.0,4:20,,
+opus5_default,L14,Mr. Rooter Plumbing,clear_fit,20,2,True,4,0.95,1,0.21794494717703367,4:19 5:1,,
+opus5_default,L15,Culligan,clear_fit,20,1,False,4,1.0,0,0.0,4:20,,
+opus5_default,L16,Salesforce,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L17,Adobe,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L18,HubSpot,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L19,Shopify,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L20,Snowflake,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L21,CrowdStrike,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L22,ServiceNow,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L23,Intuit,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L24,Pfizer,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L25,Merck & Co.,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L26,JPMorgan Chase,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L27,Goldman Sachs,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L28,Visa Inc.,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L29,Netflix,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L30,PayPal,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L31,Otis Worldwide,borderline,20,1,False,4,1.0,0,0.0,4:20,,
+opus5_default,L32,Johnson Controls,borderline,20,2,True,2,0.6,1,0.4898979485566356,1:8 2:12,,
+opus5_default,L33,Carrier Global,borderline,20,1,False,2,1.0,0,0.0,2:20,,
+opus5_default,L34,Lennox International,borderline,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L35,Sunrun,borderline,20,1,False,4,1.0,0,0.0,4:20,,
+opus5_default,L36,WM (Waste Management),borderline,20,2,True,3,0.7,1,0.458257569495584,2:6 3:14,,
+opus5_default,L37,Clean Harbors,borderline,20,2,True,3,0.6,1,0.4898979485566356,3:12 4:8,,
+opus5_default,L38,United Rentals,borderline,20,1,False,2,1.0,0,0.0,2:20,,
+opus5_default,L39,Ryder System,borderline,20,2,True,2,0.65,1,0.47696960070847283,2:13 3:7,,
+opus5_default,L40,The Home Depot,borderline,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L41,Ecolab,borderline,20,1,False,3,1.0,0,0.0,3:20,,
+opus5_default,L42,Rentokil Initial,borderline,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L43,KONE,borderline,20,1,False,1,1.0,0,0.0,1:20,,
+opus5_default,L44,Aramark,borderline,20,1,False,3,1.0,0,0.0,3:20,,
+opus5_default,L45,Cintas,borderline,20,1,False,3,1.0,0,0.0,3:20,,
+opus5_default,L46,UniFirst,borderline,20,1,False,2,1.0,0,0.0,2:20,,
+opus5_default,L47,Leslie's,borderline,20,1,False,2,1.0,0,0.0,2:20,,
+opus5_default,L48,"Frontdoor, Inc.",borderline,20,1,False,3,1.0,0,0.0,3:20,,
+opus5_default,L49,Driven Brands,borderline,20,1,False,2,1.0,0,0.0,2:20,,
+opus5_default,L50,Chemed Corporation,borderline,20,1,False,4,1.0,0,0.0,4:20,,
+kimi_default,L01,"Rollins, Inc.",clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_default,L02,Comfort Systems USA,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_default,L03,EMCOR Group,clear_fit,20,2,True,5,0.8,1,0.4,4:4 5:16,,
+kimi_default,L04,ABM Industries,clear_fit,20,2,True,5,0.85,1,0.3570714214271425,4:3 5:17,,
+kimi_default,L05,BrightView,clear_fit,20,2,True,5,0.75,1,0.4330127018922193,4:5 5:15,,
+kimi_default,L06,APi Group,clear_fit,20,2,True,5,0.95,1,0.21794494717703367,4:1 5:19,,
+kimi_default,L07,Limbach Holdings,clear_fit,20,2,True,5,0.95,1,0.21794494717703367,4:1 5:19,,
+kimi_default,L08,Roto-Rooter,clear_fit,20,2,True,5,0.95,1,0.21794494717703367,4:1 5:19,,
+kimi_default,L09,Terminix,clear_fit,20,2,True,5,0.65,1,0.47696960070847283,4:7 5:13,,
+kimi_default,L10,ServiceMaster,clear_fit,20,2,True,5,0.8,1,0.4,4:4 5:16,,
+kimi_default,L11,SERVPRO,clear_fit,20,2,True,4,0.55,1,0.49749371855331,4:11 5:9,,
+kimi_default,L12,ADT Inc.,clear_fit,20,2,True,5,0.85,1,0.3570714214271425,4:3 5:17,,
+kimi_default,L13,Vivint,clear_fit,20,2,True,4,0.95,1,0.21794494717703367,4:19 5:1,,
+kimi_default,L14,Mr. Rooter Plumbing,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_default,L15,Culligan,clear_fit,20,2,True,4,0.9,1,0.3,4:18 5:2,,
+kimi_default,L16,Salesforce,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L17,Adobe,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L18,HubSpot,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L19,Shopify,clear_non_fit,19,1,False,1,1.0,0,0.0,1:19,,
+kimi_default,L20,Snowflake,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L21,CrowdStrike,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L22,ServiceNow,clear_non_fit,19,1,False,1,1.0,0,0.0,1:19,,
+kimi_default,L23,Intuit,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L24,Pfizer,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L25,Merck & Co.,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L26,JPMorgan Chase,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L27,Goldman Sachs,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L28,Visa Inc.,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L29,Netflix,clear_non_fit,19,1,False,1,1.0,0,0.0,1:19,,
+kimi_default,L30,PayPal,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L31,Otis Worldwide,borderline,20,2,True,4,0.65,1,0.47696960070847283,4:13 5:7,,
+kimi_default,L32,Johnson Controls,borderline,20,3,True,1,0.85,2,0.5099019513592785,1:17 2:2 3:1,,
+kimi_default,L33,Carrier Global,borderline,20,4,True,3,0.65,3,0.8426149773176359,1:3 2:2 3:13 4:2,,
+kimi_default,L34,Lennox International,borderline,18,5,True,3,0.2777777777777778,4,1.247219128924647,1:3 2:3 3:5 4:5 5:2,,
+kimi_default,L35,Sunrun,borderline,19,4,True,4,0.7368421052631579,4,0.8254940600714801,1:1 3:1 4:14 5:3,,
+kimi_default,L36,WM (Waste Management),borderline,19,2,True,1,0.6842105263157895,1,0.464829519280413,1:13 2:6,,
+kimi_default,L37,Clean Harbors,borderline,20,3,True,2,0.5,2,0.5894913061275798,2:10 3:9 4:1,,
+kimi_default,L38,United Rentals,borderline,20,2,True,1,0.7,1,0.458257569495584,1:14 2:6,,
+kimi_default,L39,Ryder System,borderline,20,2,True,2,0.75,1,0.4330127018922193,1:5 2:15,,
+kimi_default,L40,The Home Depot,borderline,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_default,L41,Ecolab,borderline,19,2,True,4,0.9473684210526315,1,0.22329687826943606,4:18 5:1,,
+kimi_default,L42,Rentokil Initial,borderline,19,2,True,1,0.8947368421052632,1,0.30689220499185793,1:17 2:2,,
+kimi_default,L43,KONE,borderline,20,2,True,1,0.85,1,0.3570714214271425,1:17 2:3,,
+kimi_default,L44,Aramark,borderline,20,4,True,1,0.35,3,0.99498743710662,1:7 2:6 3:5 4:2,,
+kimi_default,L45,Cintas,borderline,19,3,True,4,0.7894736842105263,2,0.5469634129164875,2:1 3:3 4:15,,
+kimi_default,L46,UniFirst,borderline,19,2,True,2,0.5789473684210527,1,0.49372797471825575,1:8 2:11,,
+kimi_default,L47,Leslie's,borderline,20,3,True,3,0.65,2,0.5361902647381804,2:1 3:13 4:6,,
+kimi_default,L48,"Frontdoor, Inc.",borderline,19,4,True,4,0.6842105263157895,4,0.8583950752789521,1:1 3:1 4:13 5:4,,
+kimi_default,L49,Driven Brands,borderline,18,5,True,4,0.6111111111111112,4,0.9574271077563381,1:1 2:2 3:3 4:11 5:1,,
+kimi_default,L50,Chemed Corporation,borderline,17,2,True,4,0.8235294117647058,1,0.3812200410828153,4:14 5:3,,
+kimi_temp0,L01,"Rollins, Inc.",clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L02,Comfort Systems USA,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L03,EMCOR Group,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L04,ABM Industries,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L05,BrightView,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L06,APi Group,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L07,Limbach Holdings,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L08,Roto-Rooter,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L09,Terminix,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L10,ServiceMaster,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L11,SERVPRO,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L12,ADT Inc.,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L13,Vivint,clear_fit,20,1,False,4,1.0,0,0.0,4:20,,
+kimi_temp0,L14,Mr. Rooter Plumbing,clear_fit,20,1,False,5,1.0,0,0.0,5:20,,
+kimi_temp0,L15,Culligan,clear_fit,20,1,False,4,1.0,0,0.0,4:20,,
+kimi_temp0,L16,Salesforce,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L17,Adobe,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L18,HubSpot,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L19,Shopify,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L20,Snowflake,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L21,CrowdStrike,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L22,ServiceNow,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L23,Intuit,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L24,Pfizer,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L25,Merck & Co.,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L26,JPMorgan Chase,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L27,Goldman Sachs,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L28,Visa Inc.,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L29,Netflix,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L30,PayPal,clear_non_fit,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L31,Otis Worldwide,borderline,20,2,True,5,0.7,1,0.458257569495584,4:6 5:14,,
+kimi_temp0,L32,Johnson Controls,borderline,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L33,Carrier Global,borderline,20,2,True,3,0.95,1,0.21794494717703367,2:1 3:19,,
+kimi_temp0,L34,Lennox International,borderline,20,2,True,2,0.7,1,0.458257569495584,2:14 3:6,,
+kimi_temp0,L35,Sunrun,borderline,20,1,False,4,1.0,0,0.0,4:20,,
+kimi_temp0,L36,WM (Waste Management),borderline,20,2,True,1,0.6,1,0.4898979485566356,1:12 2:8,,
+kimi_temp0,L37,Clean Harbors,borderline,20,2,True,2,0.7,1,0.458257569495584,2:14 3:6,,
+kimi_temp0,L38,United Rentals,borderline,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L39,Ryder System,borderline,20,1,False,2,1.0,0,0.0,2:20,,
+kimi_temp0,L40,The Home Depot,borderline,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L41,Ecolab,borderline,20,1,False,4,1.0,0,0.0,4:20,,
+kimi_temp0,L42,Rentokil Initial,borderline,20,2,True,1,0.95,1,0.21794494717703367,1:19 2:1,,
+kimi_temp0,L43,KONE,borderline,20,1,False,1,1.0,0,0.0,1:20,,
+kimi_temp0,L44,Aramark,borderline,20,2,True,2,0.85,1,0.3570714214271425,2:17 3:3,,
+kimi_temp0,L45,Cintas,borderline,20,1,False,4,1.0,0,0.0,4:20,,
+kimi_temp0,L46,UniFirst,borderline,20,2,True,1,0.95,1,0.21794494717703367,1:19 2:1,,
+kimi_temp0,L47,Leslie's,borderline,20,2,True,3,0.95,1,0.21794494717703367,3:19 4:1,,
+kimi_temp0,L48,"Frontdoor, Inc.",borderline,20,2,True,4,0.9,1,0.3,3:2 4:18,,
+kimi_temp0,L49,Driven Brands,borderline,20,3,True,4,0.7,2,0.5722761571129799,2:1 3:5 4:14,,
+kimi_temp0,L50,Chemed Corporation,borderline,20,1,False,4,1.0,0,0.0,4:20,,

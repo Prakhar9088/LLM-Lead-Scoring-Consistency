@@ -1,0 +1,3 @@
+full run: 4000 jobs, 0 already done, 4000 to do; spend so far $0.0305
+finished 4000 jobs in 471s: 4000 ok, 0 failed; stopped_by_cap=False
+total spend so far $3.8938

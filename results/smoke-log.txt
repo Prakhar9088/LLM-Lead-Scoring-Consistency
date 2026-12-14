@@ -1,0 +1,25 @@
+smoke-01 jev_default   L01 reasoning_off=True status=200 provider=TypeSafe score=5 invalid=None in=736 out=19 rtok=None cost=3.0912e-05 215.0ms
+smoke-02 opus5_default L01 reasoning_off=True status=200 provider=Anthropic score=5 invalid=None in=710 out=3 rtok=0 cost=0.003625 839.6ms
+smoke-03 kimi_default  L01 reasoning_off=True status=200 provider=CoreWeave score=5 invalid=None in=446 out=2 rtok=0 cost=0.00029672 574.2ms
+smoke-04 kimi_temp0    L01 reasoning_off=True status=200 provider=CoreWeave score=5 invalid=None in=446 out=2 rtok=0 cost=0.00010472 342.2ms
+smoke-05 jev_default   L31 reasoning_off=True status=200 provider=TypeSafe score=2 invalid=None in=729 out=19 rtok=None cost=3.0618e-05 79.3ms
+smoke-06 opus5_default L31 reasoning_off=True status=200 provider=Anthropic score=4 invalid=None in=708 out=3 rtok=0 cost=0.003615 724.8ms
+smoke-07 kimi_default  L31 reasoning_off=True status=200 provider=CoreWeave score=4 invalid=None in=440 out=2 rtok=0 cost=0.00013282 329.7ms
+smoke-08 kimi_temp0    L31 reasoning_off=True status=200 provider=CoreWeave score=5 invalid=None in=440 out=2 rtok=0 cost=0.00010082 346.2ms
+smoke-09 kimi_default  L47 reasoning_off=True status=200 provider=CoreWeave score=3 invalid=None in=444 out=2 rtok=0 cost=0.00013542 344.7ms
+smoke-10 kimi_default  L47 reasoning_off=True status=200 provider=CoreWeave score=3 invalid=None in=444 out=2 rtok=0 cost=0.00029542 443.5ms
+smoke-11 kimi_temp0    L47 reasoning_off=True status=200 provider=CoreWeave score=4 invalid=None in=444 out=2 rtok=0 cost=0.00010342 348.3ms
+smoke-12 kimi_temp0    L47 reasoning_off=True status=200 provider=CoreWeave score=4 invalid=None in=444 out=2 rtok=0 cost=0.00010342 332.1ms
+smoke-13 kimi_default  L48 reasoning_off=True status=200 provider=CoreWeave score=3 invalid=None in=446 out=2 rtok=0 cost=0.00013672 331.8ms
+smoke-14 kimi_default  L48 reasoning_off=True status=200 provider=CoreWeave score=4 invalid=None in=446 out=2 rtok=0 cost=0.00010472 349.2ms
+smoke-15 kimi_temp0    L48 reasoning_off=True status=200 provider=CoreWeave score=4 invalid=None in=446 out=2 rtok=0 cost=0.00029672 446.0ms
+smoke-16 kimi_temp0    L48 reasoning_off=True status=200 provider=CoreWeave score=4 invalid=None in=446 out=2 rtok=0 cost=0.00010472 390.9ms
+smoke-17 kimi_default  L50 reasoning_off=True status=200 provider=CoreWeave score=4 invalid=None in=457 out=2 rtok=0 cost=0.00014387 385.1ms
+smoke-18 kimi_default  L50 reasoning_off=True status=200 provider=CoreWeave score=5 invalid=None in=457 out=2 rtok=0 cost=9.587e-05 335.6ms
+smoke-19 kimi_temp0    L50 reasoning_off=True status=200 provider=CoreWeave score=4 invalid=None in=457 out=2 rtok=0 cost=9.587e-05 332.8ms
+smoke-20 kimi_temp0    L50 reasoning_off=True status=200 provider=CoreWeave score=4 invalid=None in=457 out=2 rtok=0 cost=9.587e-05 336.6ms
+smoke-21 opus5_default L01 reasoning_off=False status=200 provider=Anthropic score=5 invalid=None in=710 out=3 rtok=0 cost=0.003625 632.4ms
+smoke-22 opus5_default L31 reasoning_off=False status=200 provider=Anthropic score=4 invalid=None in=708 out=132 rtok=129 cost=0.00684 3341.2ms
+smoke-23 kimi_default  L01 reasoning_off=False status=200 provider=CoreWeave score=5 invalid=None in=445 out=444 rtok=442 cost=0.00161129 4512.6ms
+smoke-24 kimi_default  L31 reasoning_off=False status=200 provider=CoreWeave score=1 invalid=None in=439 out=2361 rtok=2359 cost=0.00817636 13916.0ms
+smoke calls: 24; total spend so far $0.0299

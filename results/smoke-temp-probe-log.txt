@@ -1,0 +1,7 @@
+probe-01 temp=-1 status=400 provider=None content=None top=None err={"message": "Expected temperature to be at least 0", "code": 400, "metadata": {"provider_name": null}} cost=None
+probe-02 temp=2 status=200 provider=CoreWeave content='4-er胸闷 gearbox predefined Circular实schaft Alo president' top=[('4', -0.3654), ('5', -1.2404), ('3', -4.4904), ('2', -5.6154), ('1', -6.3654)] err=None cost=0.000132
+probe-03 temp=0 status=200 provider=CoreWeave content='4' top=[('4', -0.5243), ('3', -1.5243), ('5', -1.7743), ('2', -4.1493), ('1', -5.3993)] err=None cost=0.00010472
+probe-04 temp=None status=200 provider=CoreWeave content='4' top=[('4', -0.5243), ('3', -1.5243), ('5', -1.7743), ('2', -4.1493), ('1', -5.3993)] err=None cost=0.00010472
+probe-05 temp=0 status=200 provider=CoreWeave content='4' top=[('4', -0.5243), ('3', -1.5243), ('5', -1.7743), ('2', -4.1493), ('1', -5.3993)] err=None cost=0.00010472
+probe-06 temp=None status=200 provider=CoreWeave content='3' top=[('3', -1.5243), ('4', -0.5243), ('5', -1.7743), ('2', -4.1493), ('1', -5.3993)] err=None cost=0.00010472
+total spend 0.03045

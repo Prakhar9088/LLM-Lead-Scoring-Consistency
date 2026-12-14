@@ -1,0 +1,7 @@
+setting_a,setting_b,companies,same_majority_share,avg_abs_majority_diff
+jev_default,opus5_default,50,0.64,0.46
+jev_default,kimi_default,50,0.64,0.52
+jev_default,kimi_temp0,50,0.68,0.46
+opus5_default,kimi_default,50,0.7,0.38
+opus5_default,kimi_temp0,50,0.64,0.4
+kimi_default,kimi_temp0,50,0.9,0.1

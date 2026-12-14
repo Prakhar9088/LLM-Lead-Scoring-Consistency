@@ -1,0 +1,13 @@
+{
+  "full_attempts": 4000,
+  "full_failed_attempts": 0,
+  "full_successful_jobs": 4000,
+  "spend_by_phase_usd": {
+    "smoke": 0.009649,
+    "smoke_reasoning_on": 0.020253,
+    "smoke_temp_probe": 0.000551,
+    "full": 3.863349,
+    "total": 3.893801
+  },
+  "retried_attempts": 0
+}
